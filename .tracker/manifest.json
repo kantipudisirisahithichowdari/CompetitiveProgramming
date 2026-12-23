@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "Coding Profile Tracker",
-  "updatedAt": 1798023758700,
+  "updatedAt": 1798024023886,
   "problems": [
     {
       "platform": "leetcode",
@@ -106,6 +106,21 @@
       "lang": "java",
       "solvedAt": 1792048280000,
       "submissionId": "2172804383"
+    },
+    {
+      "platform": "leetcode",
+      "questionFrontendId": "136",
+      "titleSlug": "single-number",
+      "title": "Single Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "dir": "leetcode/0136-single-number",
+      "lang": "java",
+      "solvedAt": 1798024018000,
+      "submissionId": "2223250576"
     },
     {
       "platform": "leetcode",
