@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "Coding Profile Tracker",
-  "updatedAt": 1793255769591,
+  "updatedAt": 1798023758700,
   "problems": [
     {
       "platform": "leetcode",
@@ -152,6 +152,20 @@
       "lang": "java",
       "solvedAt": 1792063620000,
       "submissionId": "2172962438"
+    },
+    {
+      "platform": "leetcode",
+      "questionFrontendId": "2220",
+      "titleSlug": "minimum-bit-flips-to-convert-number",
+      "title": "Minimum Bit Flips to Convert Number",
+      "difficulty": "Easy",
+      "tags": [
+        "Bit Manipulation"
+      ],
+      "dir": "leetcode/2220-minimum-bit-flips-to-convert-number",
+      "lang": "java",
+      "solvedAt": 1798023753000,
+      "submissionId": "2223248382"
     },
     {
       "platform": "leetcode",
