@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "Coding Profile Tracker",
-  "updatedAt": 1798024023886,
+  "updatedAt": 1798512746569,
   "problems": [
     {
       "platform": "leetcode",
@@ -167,6 +167,20 @@
       "lang": "java",
       "solvedAt": 1792063620000,
       "submissionId": "2172962438"
+    },
+    {
+      "platform": "leetcode",
+      "questionFrontendId": "1757",
+      "titleSlug": "recyclable-and-low-fat-products",
+      "title": "Recyclable and Low Fat Products",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "leetcode/1757-recyclable-and-low-fat-products",
+      "lang": "mysql",
+      "solvedAt": 1798512740000,
+      "submissionId": "2227040692"
     },
     {
       "platform": "leetcode",
