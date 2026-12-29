@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "Coding Profile Tracker",
-  "updatedAt": 1798512746569,
+  "updatedAt": 1798513172011,
   "problems": [
     {
       "platform": "leetcode",
@@ -152,6 +152,20 @@
       "lang": "java",
       "solvedAt": 1793255719000,
       "submissionId": "2184496209"
+    },
+    {
+      "platform": "leetcode",
+      "questionFrontendId": "584",
+      "titleSlug": "find-customer-referee",
+      "title": "Find Customer Referee",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "leetcode/0584-find-customer-referee",
+      "lang": "mysql",
+      "solvedAt": 1798513164000,
+      "submissionId": "2227042935"
     },
     {
       "platform": "leetcode",
