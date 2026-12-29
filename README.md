@@ -2,7 +2,7 @@
 
 Accepted solutions, committed automatically by [Coding Profile Tracker](https://github.com/Saksham-Sharma23/Coding-Profile-Tracker).
 
-**26 solved** — 22 Easy · 4 Medium
+**27 solved** — 23 Easy · 4 Medium
 
 | # | Problem | Difficulty | Language | Solved |
 | ---: | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Accepted solutions, committed automatically by [Coding Profile Tracker](https://
 | 344 | [Reverse String](leetcode/0344-reverse-string) | Easy | Java | 2026-10-29 |
 | 584 | [Find Customer Referee](leetcode/0584-find-customer-referee) | Easy | MySQL | 2026-12-29 |
 | 876 | [Middle of the Linked List](leetcode/0876-middle-of-the-linked-list) | Easy | Java | 2026-10-15 |
+| 1148 | [Article Views I](leetcode/1148-article-views-i) | Easy | MySQL | 2026-12-29 |
 | 1757 | [Recyclable and Low Fat Products](leetcode/1757-recyclable-and-low-fat-products) | Easy | MySQL | 2026-12-29 |
 | 2220 | [Minimum Bit Flips to Convert Number](leetcode/2220-minimum-bit-flips-to-convert-number) | Easy | Java | 2026-12-23 |
 | 2877 | [Create a DataFrame from List](leetcode/2877-create-a-dataframe-from-list) | Easy | Pandas | 2026-10-19 |
