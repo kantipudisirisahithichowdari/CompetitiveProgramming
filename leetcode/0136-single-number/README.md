@@ -5,9 +5,9 @@
 **Difficulty:** Easy  
 **Language:** Java  
 **Topics:** Array, Bit Manipulation  
-**Solved:** 2026-12-23
+**Solved:** 2026-12-30
 
-> Runtime 1 ms (beats 99.92%) · Memory 46.6 MB (beats 26.81%)
+> Runtime 1 ms (beats 99.91%) · Memory 46.2 MB (beats 87.68%)
 
 ## Problem
 
