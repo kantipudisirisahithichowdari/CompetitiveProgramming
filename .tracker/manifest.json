@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "Coding Profile Tracker",
-  "updatedAt": 1798628512774,
+  "updatedAt": 1798629503483,
   "problems": [
     {
       "platform": "leetcode",
@@ -195,6 +195,20 @@
       "lang": "mysql",
       "solvedAt": 1798514264000,
       "submissionId": "2228099938"
+    },
+    {
+      "platform": "leetcode",
+      "questionFrontendId": "1683",
+      "titleSlug": "invalid-tweets",
+      "title": "Invalid Tweets",
+      "difficulty": "Easy",
+      "tags": [
+        "Database"
+      ],
+      "dir": "leetcode/1683-invalid-tweets",
+      "lang": "mysql",
+      "solvedAt": 1798629496000,
+      "submissionId": "2228109806"
     },
     {
       "platform": "leetcode",
