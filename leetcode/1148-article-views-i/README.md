@@ -5,9 +5,9 @@
 **Difficulty:** Easy  
 **Language:** MySQL  
 **Topics:** Database  
-**Solved:** 2026-12-29
+**Solved:** 2026-12-30
 
-> Runtime 357 ms (beats 90.54%) · Memory 0B (beats 100.00%)
+> Runtime 358 ms (beats 88.96%) · Memory 0B (beats 100.00%)
 
 ## Problem
 
