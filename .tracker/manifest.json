@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "Coding Profile Tracker",
-  "updatedAt": 1798629503483,
+  "updatedAt": 1798887684080,
   "problems": [
     {
       "platform": "leetcode",
@@ -121,6 +121,21 @@
       "lang": "java",
       "solvedAt": 1798024018000,
       "submissionId": "2228100992"
+    },
+    {
+      "platform": "leetcode",
+      "questionFrontendId": "191",
+      "titleSlug": "number-of-1-bits",
+      "title": "Number of 1 Bits",
+      "difficulty": "Easy",
+      "tags": [
+        "Divide and Conquer",
+        "Bit Manipulation"
+      ],
+      "dir": "leetcode/0191-number-of-1-bits",
+      "lang": "java",
+      "solvedAt": 1798887677000,
+      "submissionId": "2230175163"
     },
     {
       "platform": "leetcode",
