@@ -7,7 +7,7 @@
 **Topics:** Divide and Conquer, Bit Manipulation  
 **Solved:** 2027-01-02
 
-> Runtime 1 ms (beats 99.78%) · Memory 42.4 MB (beats 6.40%)
+> Runtime 1 ms (beats 99.78%) · Memory 42.3 MB (beats 6.40%)
 
 ## Problem
 
