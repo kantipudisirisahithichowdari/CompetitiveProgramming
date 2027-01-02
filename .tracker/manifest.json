@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generator": "Coding Profile Tracker",
-  "updatedAt": 1798887961650,
+  "updatedAt": 1798888146128,
   "problems": [
     {
       "platform": "leetcode",
@@ -136,6 +136,22 @@
       "lang": "java",
       "solvedAt": 1798887677000,
       "submissionId": "2230178029"
+    },
+    {
+      "platform": "leetcode",
+      "questionFrontendId": "231",
+      "titleSlug": "power-of-two",
+      "title": "Power of Two",
+      "difficulty": "Easy",
+      "tags": [
+        "Math",
+        "Bit Manipulation",
+        "Recursion"
+      ],
+      "dir": "leetcode/0231-power-of-two",
+      "lang": "java",
+      "solvedAt": 1798888139000,
+      "submissionId": "2230179971"
     },
     {
       "platform": "leetcode",

@@ -2,7 +2,7 @@
 
 Accepted solutions, committed automatically by [Coding Profile Tracker](https://github.com/Saksham-Sharma23/Coding-Profile-Tracker).
 
-**29 solved** — 25 Easy · 4 Medium
+**30 solved** — 26 Easy · 4 Medium
 
 | # | Problem | Difficulty | Language | Solved |
 | ---: | --- | --- | --- | --- |
@@ -15,6 +15,7 @@ Accepted solutions, committed automatically by [Coding Profile Tracker](https://
 | 83 | [Remove Duplicates from Sorted List](leetcode/0083-remove-duplicates-from-sorted-list) | Easy | Java | 2026-10-15 |
 | 136 | [Single Number](leetcode/0136-single-number) | Easy | Java | 2026-12-23 |
 | 191 | [Number of 1 Bits](leetcode/0191-number-of-1-bits) | Easy | Java | 2027-01-02 |
+| 231 | [Power of Two](leetcode/0231-power-of-two) | Easy | Java | 2027-01-02 |
 | 242 | [Valid Anagram](leetcode/0242-valid-anagram) | Easy | Java | 2026-10-17 |
 | 344 | [Reverse String](leetcode/0344-reverse-string) | Easy | Java | 2026-10-29 |
 | 584 | [Find Customer Referee](leetcode/0584-find-customer-referee) | Easy | MySQL | 2026-12-29 |
